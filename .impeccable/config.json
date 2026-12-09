@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "docs/design/prototype/index.html"
+        ],
+        "createdAt": "2026-12-08T16:55:49.373Z",
+        "reason": "agent: the only gradient text is the transitions.dev shimmer-text snippet pasted verbatim as a loading indicator; the user asked for transitions-dev components"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "docs/design/prototype/index.html"
+        ],
+        "createdAt": "2026-12-08T16:56:52.006Z",
+        "reason": "agent: only hits are the segmented-control frame (.seg) and the table wrapper (.tbl); the buttons and cells inside carry their own padding"
+      }
+    ]
+  }
+}
